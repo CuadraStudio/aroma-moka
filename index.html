@@ -24,6 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Yellowtail&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="engine/cuadra-motion.css">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/shared-table.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -158,75 +159,17 @@
     </div>
   </section>
 
-  <section class="juntos" id="juntos" aria-labelledby="h-juntos">
-    <div class="juntos__in">
-      <div class="juntos__head" data-reveal>
-        <p class="label label--accent">Juntos</p>
-        <h2 class="juntos__statement" id="h-juntos">Aroma Moka y Dolce Shop trabajan como un solo equipo, con una misma pasión: recibirte bien.</h2>
-        <p class="lead">Un café con dibujo, algo dulce para compartir y una mesa donde quedarse.</p>
-      </div>
-      <ol class="promises">
-        <li data-reveal="stagger"><span class="label label--accent">01</span><span class="promises__text">Cada taza sale con dibujo.</span></li>
-        <li data-reveal="stagger"><span class="label label--accent">02</span><span class="promises__text">Lo dulce llega para compartir.</span></li>
-        <li data-reveal="stagger"><span class="label label--accent">03</span><span class="promises__text">Hay una mesa donde quedarse.</span></li>
-      </ol>
-      <button type="button" class="link" data-set-mode="dolce">Mirá lo que prepara Dolce Shop →</button>
-    </div>
-  </section>
-
-  <section class="lanes" id="cafe" aria-labelledby="h-marcas">
-    <div class="lanes__head">
-      <p class="label label--accent">Aroma Moka &amp; Dolce Shop</p>
-      <h2 id="h-marcas">Dos marcas, una <em>misma mesa.</em></h2>
-      <p>Un café con dibujo y algo dulce para compartir.</p>
-    </div>
-
-
-    <div class="lane lane--l">
-
-      <div class="lane__bar"><span class="label label--accent">01 — Café</span><span class="lane__name">Aroma Moka</span></div>
-
-      <div class="lane__text" data-reveal>
-
-        <p class="lead">Café y momentos para quedarse</p>
-      </div>
-      <div class="stack-wrap">
-        <div class="stack stack--l" data-stack>
-          <figure class="stack__card is-active" data-caption="Latte art con caramelo"><img src="img/04_latte_art.webp" alt="Café con latte art de hojas y caramelo" width="900" height="1350" loading="lazy" decoding="async"></figure>
-          <figure class="stack__card" data-caption="Latte art en cerámica"><img src="img/latte_ceramica.webp" alt="Café con latte art de hojas en una taza de cerámica azul" width="900" height="1598" loading="lazy" decoding="async" style="object-position:50% 45%"></figure>
-          <figure class="stack__card" data-caption="Cheesecake de frutilla"><img src="img/07_cheesecake_frutilla.webp" alt="Porción de cheesecake con frutilla y arándanos" width="900" height="1350" loading="lazy" decoding="async"></figure>
-        </div>
-        <div class="stack__bar">
-          <p class="stack__caption" aria-live="polite">Latte art con caramelo</p>
-          <div class="stack__ctrl"><span class="stack__count">1 / 3</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="lane lane--r" id="comer">
-      <span class="amp lanes__amp" aria-hidden="true">&amp;</span>
-      <div class="lane__bar"><span class="lane__name">Dolce Shop</span><span class="label">Comida — 02</span></div>
-
-      <div class="lane__text" data-reveal>
-
-        <p class="lead">Pastelería artesanal, hecha a tu medida</p>
-      </div>
-      <div class="stack-wrap">
-        <div class="stack stack--r" data-stack>
-          <figure class="stack__card is-active" data-caption="Torta lambeth con moños de cinta"><img src="img/dolce_torta_lambeth.webp" alt="Torta lambeth verde menta con moños de cinta rosa" width="627" height="640" loading="lazy" decoding="async"></figure>
-          <figure class="stack__card" data-caption="Caja de meriendas con letras de chocolate"><img src="img/dolce_galletas_papa.webp" alt="Caja de meriendas con galletas de chocolate que arman una palabra" width="640" height="640" loading="lazy" decoding="async"></figure>
-          <figure class="stack__card stack__card--paper" data-caption="El papel de Dolce Shop"><img src="img/08_surtido_pasteleria.webp" alt="Papel rosa de Dolce Shop con íconos de repostería bajo una galletita" width="1440" height="1439" loading="lazy" decoding="async"></figure>
-        </div>
-        <div class="stack__bar">
-          <p class="stack__caption" aria-live="polite">Torta lambeth con moños de cinta</p>
-          <div class="stack__ctrl"><span class="stack__count">1 / 3</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
+<section class="table-intro table-intro--aroma" id="juntos" aria-labelledby="h-juntos">
+ <div class="table-intro__copy"><p class="label">Aroma Moka · La mesa compartida</p><h2 id="h-juntos">Un ratito<br>para vos.</h2><p class="table-lead">Café de especialidad, cosas ricas y ese momento del día que siempre suma.</p><a class="table-button" href="#cafe">Elegí tu próxima pausa <span aria-hidden="true">↗</span></a><svg class="table-mark" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M50 22C28 0 12 26 26 39C0 43 10 72 30 69C25 96 55 100 61 77C81 94 102 71 84 55C108 36 82 14 67 29C68 5 40 1 50 22Z"/><circle cx="52" cy="49" r="15"/></svg></div>
+ <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><clipPath id="coffee-petals" clipPathUnits="objectBoundingBox"><path d="M0.99300,0.50000C0.99300,0.50802,0.99176,0.51618,0.98952,0.52405C0.98728,0.53192,0.98373,0.53976,0.97955,0.54723C0.97537,0.55471,0.97001,0.56197,0.96446,0.56890C0.95891,0.57582,0.95246,0.58241,0.94626,0.58877C0.94006,0.59512,0.93335,0.60110,0.92726,0.60702C0.92116,0.61294,0.91501,0.61854,0.90969,0.62428C0.90438,0.63002,0.89942,0.63557,0.89535,0.64146C0.89127,0.64734,0.88789,0.65323,0.88526,0.65958C0.88263,0.66592,0.88086,0.67249,0.87958,0.67953C0.87830,0.68657,0.87787,0.69400,0.87758,0.70182C0.87728,0.70964,0.87767,0.71795,0.87779,0.72644C0.87792,0.73493,0.87843,0.74391,0.87832,0.75278C0.87821,0.76166,0.87811,0.77089,0.87714,0.77971C0.87617,0.78852,0.87482,0.79746,0.87249,0.80570C0.87016,0.81393,0.86713,0.82198,0.86315,0.82914C0.85916,0.83629,0.85427,0.84294,0.84860,0.84860C0.84294,0.85427,0.83629,0.85916,0.82914,0.86315C0.82198,0.86713,0.81393,0.87016,0.80570,0.87249C0.79746,0.87482,0.78852,0.87617,0.77971,0.87714C0.77089,0.87811,0.76166,0.87821,0.75278,0.87832C0.74391,0.87843,0.73493,0.87792,0.72644,0.87779C0.71795,0.87767,0.70964,0.87728,0.70182,0.87758C0.69400,0.87787,0.68657,0.87830,0.67953,0.87958C0.67249,0.88086,0.66592,0.88263,0.65958,0.88526C0.65323,0.88789,0.64734,0.89127,0.64146,0.89535C0.63557,0.89942,0.63002,0.90438,0.62428,0.90969C0.61854,0.91501,0.61294,0.92116,0.60702,0.92726C0.60110,0.93335,0.59512,0.94006,0.58877,0.94626C0.58241,0.95246,0.57582,0.95891,0.56890,0.96446C0.56197,0.97001,0.55471,0.97537,0.54723,0.97955C0.53976,0.98373,0.53192,0.98728,0.52405,0.98952C0.51618,0.99176,0.50802,0.99300,0.50000,0.99300C0.49198,0.99300,0.48382,0.99176,0.47595,0.98952C0.46808,0.98728,0.46024,0.98373,0.45277,0.97955C0.44529,0.97537,0.43803,0.97001,0.43110,0.96446C0.42418,0.95891,0.41759,0.95246,0.41123,0.94626C0.40488,0.94006,0.39890,0.93335,0.39298,0.92726C0.38706,0.92116,0.38146,0.91501,0.37572,0.90969C0.36998,0.90438,0.36443,0.89942,0.35854,0.89535C0.35266,0.89127,0.34677,0.88789,0.34042,0.88526C0.33408,0.88263,0.32751,0.88086,0.32047,0.87958C0.31343,0.87830,0.30600,0.87787,0.29818,0.87758C0.29036,0.87728,0.28205,0.87767,0.27356,0.87779C0.26507,0.87792,0.25609,0.87843,0.24722,0.87832C0.23834,0.87821,0.22911,0.87811,0.22029,0.87714C0.21148,0.87617,0.20254,0.87482,0.19430,0.87249C0.18607,0.87016,0.17802,0.86713,0.17086,0.86315C0.16371,0.85916,0.15706,0.85427,0.15140,0.84860C0.14573,0.84294,0.14084,0.83629,0.13685,0.82914C0.13287,0.82198,0.12984,0.81393,0.12751,0.80570C0.12518,0.79746,0.12383,0.78852,0.12286,0.77971C0.12189,0.77089,0.12179,0.76166,0.12168,0.75278C0.12157,0.74391,0.12208,0.73493,0.12221,0.72644C0.12233,0.71795,0.12272,0.70964,0.12242,0.70182C0.12213,0.69400,0.12170,0.68657,0.12042,0.67953C0.11914,0.67249,0.11737,0.66592,0.11474,0.65958C0.11211,0.65323,0.10873,0.64734,0.10465,0.64146C0.10058,0.63557,0.09562,0.63002,0.09031,0.62428C0.08499,0.61854,0.07884,0.61294,0.07274,0.60702C0.06665,0.60110,0.05994,0.59512,0.05374,0.58877C0.04754,0.58241,0.04109,0.57582,0.03554,0.56890C0.02999,0.56197,0.02463,0.55471,0.02045,0.54723C0.01627,0.53976,0.01272,0.53192,0.01048,0.52405C0.00824,0.51618,0.00700,0.50802,0.00700,0.50000C0.00700,0.49198,0.00824,0.48382,0.01048,0.47595C0.01272,0.46808,0.01627,0.46024,0.02045,0.45277C0.02463,0.44529,0.02999,0.43803,0.03554,0.43110C0.04109,0.42418,0.04754,0.41759,0.05374,0.41123C0.05994,0.40488,0.06665,0.39890,0.07274,0.39298C0.07884,0.38706,0.08499,0.38146,0.09031,0.37572C0.09562,0.36998,0.10058,0.36443,0.10465,0.35854C0.10873,0.35266,0.11211,0.34677,0.11474,0.34042C0.11737,0.33408,0.11914,0.32751,0.12042,0.32047C0.12170,0.31343,0.12213,0.30600,0.12242,0.29818C0.12272,0.29036,0.12233,0.28205,0.12221,0.27356C0.12208,0.26507,0.12157,0.25609,0.12168,0.24722C0.12179,0.23834,0.12189,0.22911,0.12286,0.22029C0.12383,0.21148,0.12518,0.20254,0.12751,0.19430C0.12984,0.18607,0.13287,0.17802,0.13685,0.17086C0.14084,0.16371,0.14573,0.15706,0.15140,0.15140C0.15706,0.14573,0.16371,0.14084,0.17086,0.13685C0.17802,0.13287,0.18607,0.12984,0.19430,0.12751C0.20254,0.12518,0.21148,0.12383,0.22029,0.12286C0.22911,0.12189,0.23834,0.12179,0.24722,0.12168C0.25609,0.12157,0.26507,0.12208,0.27356,0.12221C0.28205,0.12233,0.29036,0.12272,0.29818,0.12242C0.30600,0.12213,0.31343,0.12170,0.32047,0.12042C0.32751,0.11914,0.33408,0.11737,0.34042,0.11474C0.34677,0.11211,0.35266,0.10873,0.35854,0.10465C0.36443,0.10058,0.36998,0.09562,0.37572,0.09031C0.38146,0.08499,0.38706,0.07884,0.39298,0.07274C0.39890,0.06665,0.40488,0.05994,0.41123,0.05374C0.41759,0.04754,0.42418,0.04109,0.43110,0.03554C0.43803,0.02999,0.44529,0.02463,0.45277,0.02045C0.46024,0.01627,0.46808,0.01272,0.47595,0.01048C0.48382,0.00824,0.49198,0.00700,0.50000,0.00700C0.50802,0.00700,0.51618,0.00824,0.52405,0.01048C0.53192,0.01272,0.53976,0.01627,0.54723,0.02045C0.55471,0.02463,0.56197,0.02999,0.56890,0.03554C0.57582,0.04109,0.58241,0.04754,0.58877,0.05374C0.59512,0.05994,0.60110,0.06665,0.60702,0.07274C0.61294,0.07884,0.61854,0.08499,0.62428,0.09031C0.63002,0.09562,0.63557,0.10058,0.64146,0.10465C0.64734,0.10873,0.65323,0.11211,0.65958,0.11474C0.66592,0.11737,0.67249,0.11914,0.67953,0.12042C0.68657,0.12170,0.69400,0.12213,0.70182,0.12242C0.70964,0.12272,0.71795,0.12233,0.72644,0.12221C0.73493,0.12208,0.74391,0.12157,0.75278,0.12168C0.76166,0.12179,0.77089,0.12189,0.77971,0.12286C0.78852,0.12383,0.79746,0.12518,0.80570,0.12751C0.81393,0.12984,0.82198,0.13287,0.82914,0.13685C0.83629,0.14084,0.84294,0.14573,0.84860,0.15140C0.85427,0.15706,0.85916,0.16371,0.86315,0.17086C0.86713,0.17802,0.87016,0.18607,0.87249,0.19430C0.87482,0.20254,0.87617,0.21148,0.87714,0.22029C0.87811,0.22911,0.87821,0.23834,0.87832,0.24722C0.87843,0.25609,0.87792,0.26507,0.87779,0.27356C0.87767,0.28205,0.87728,0.29036,0.87758,0.29818C0.87787,0.30600,0.87830,0.31343,0.87958,0.32047C0.88086,0.32751,0.88263,0.33408,0.88526,0.34042C0.88789,0.34677,0.89127,0.35266,0.89535,0.35854C0.89942,0.36443,0.90438,0.36998,0.90969,0.37572C0.91501,0.38146,0.92116,0.38706,0.92726,0.39298C0.93335,0.39890,0.94006,0.40488,0.94626,0.41123C0.95246,0.41759,0.95891,0.42418,0.96446,0.43110C0.97001,0.43803,0.97537,0.44529,0.97955,0.45277C0.98373,0.46024,0.98728,0.46808,0.98952,0.47595C0.99176,0.48382,0.99300,0.49198,0.99300,0.50000Z"/></clipPath></defs></svg><div class="coffee-collage"><figure class="coffee-collage__main"><img class="" src="img/03_cafe_taza_rosa.webp" alt="Café servido en la taza rosa de Aroma Moka" loading="lazy" decoding="async" width="900" height="900"><figcaption>Nuestra pausa favorita ↗</figcaption></figure><figure class="coffee-collage__small"><img class="" src="img/latte_ceramica.webp" alt="Latte art en una taza de cerámica azul" loading="lazy" decoding="async" width="900" height="900"></figure></div>
+ <div class="table-ribbon"><span>Un cafecito</span><svg class="table-mark" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M50 22C28 0 12 26 26 39C0 43 10 72 30 69C25 96 55 100 61 77C81 94 102 71 84 55C108 36 82 14 67 29C68 5 40 1 50 22Z"/><circle cx="52" cy="49" r="15"/></svg><span>Algo dulce</span><svg class="table-mark" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M50 22C28 0 12 26 26 39C0 43 10 72 30 69C25 96 55 100 61 77C81 94 102 71 84 55C108 36 82 14 67 29C68 5 40 1 50 22Z"/><circle cx="52" cy="49" r="15"/></svg><span>Una mesa compartida</span></div>
+</section>
+<section class="table-menu" id="cafe" aria-labelledby="h-marcas"><div class="table-section-head"><p class="label">01 — A tu gusto</p><h2 id="h-marcas">¿Qué te servimos hoy?</h2><p>Para empezar el día, hacer una pausa o quedarte un poquito más.</p></div><div class="table-menu__grid">
+ <article><img class="" src="img/04_latte_art.webp" alt="Café con latte art" loading="lazy" decoding="async" width="900" height="900"><span class="hand-note">Tu pausa de todos los días</span><h3>Un cafecito</h3><p>Café de especialidad, servido con cuidado.</p></article>
+ <article><img class="" src="img/07_cheesecake_frutilla.webp" alt="Cheesecake con frutillas y arándanos" loading="lazy" decoding="async" width="900" height="900"><span class="hand-note">Lo dulce viene de Dolce</span><h3>Algo dulce</h3><p>Pastelería de Dolce Shop para acompañar tu taza.</p><button class="link" data-set-mode="dolce" type="button">Conocé Dolce Shop →</button></article>
+ <article id="comer"><img class="" src="img/dolce_surtido_tabla.webp" alt="Croissant de jamón y queso y scones sobre una tabla" loading="lazy" decoding="async" width="900" height="900"><span class="hand-note">¿Compartimos?</span><h3>Una pausa salada</h3><p>Algo rico para disfrutar alrededor de la mesa.</p></article>
+</div></section>
+<section class="table-place" aria-labelledby="h-lugar"><img class="" src="img/13_salon_cafe.webp" alt="El espacio de Aroma Moka, con mesas para disfrutar del café" loading="lazy" decoding="async" width="900" height="900"><div><p class="label">02 — Quedate un ratito</p><h2 id="h-lugar">Tu próximo<br>ratito favorito.</h2><p>Una mesa, un café y tiempo para disfrutarlo. Te esperamos en Las Piedras.</p><a class="link" href="#visitanos">Vení a conocernos →</a></div></section>
 </main>
 
 <!-- ============================ DOLCE SHOP ============================ -->
@@ -261,109 +204,42 @@
     </div>
   </section>
 
-  <section class="juntos" id="d-medida" aria-labelledby="h-medida">
-    <div class="juntos__in">
-      <div class="juntos__head" data-reveal>
-        <p class="label label--accent">A medida</p>
-        <h2 class="juntos__statement" id="h-medida">Cada torta y cada galleta se piensa para una ocasión y para quien la recibe.</h2>
-        <p class="lead">Pastelería artesanal con presupuesto, siempre por WhatsApp.</p>
-      </div>
-      <ol class="promises">
-        <li data-reveal="stagger"><span class="label label--accent">01</span><span class="promises__text">Cada pedido es a medida.</span></li>
-        <li data-reveal="stagger"><span class="label label--accent">02</span><span class="promises__text">El presupuesto llega por WhatsApp.</span></li>
-        <li data-reveal="stagger"><span class="label label--accent">03</span><span class="promises__text">Hay ideas para Mamá, San Valentín, Pascuas y Fiestas.</span></li>
-      </ol>
-      <button type="button" class="link" data-set-mode="aroma">Mirá el café y la vitrina de Aroma Moka →</button>
-    </div>
-  </section>
-
-  <section class="prod" id="d-tortas" aria-label="Tortas, alfajores, galletas y cajas de meriendas" data-prod style="--n:4">
-    <div class="prod__track">
-      <div class="prod__pin">
-      <article class="slide slide--1" data-slide aria-label="Tortas">
-        <div class="slide__photo">
-          <img class="slide__img" src="img/dolce_torta_lambeth.webp" alt="Torta lambeth verde menta con moños de cinta rosa" width="627" height="640" loading="lazy" decoding="async" style="object-position:50% 60%">
-        </div>
-        <div class="slide__panel">
-          <p class="slide__count" aria-hidden="true"><b>01</b> / 04</p>
-          <div class="slide__main">
-            <h2 class="slide__title"><span>Tortas</span></h2>
-            <p class="slide__text">Con buttercream pastel, toppers de fondant y moños de cinta: cada torta se arma a tu medida.</p>
-            <a class="link" href="https://wa.me/59893329614?text=Hola%20Dolce%20Shop%2C%20quisiera%20pedir%20un%20presupuesto%20de%20una%20torta" target="_blank" rel="noopener">Pedir presupuesto →</a>
-          </div>
-          <div class="slide__foot">
-            <dl class="slide__facts">
-              <div><dt>Pedidos</dt><dd>Con presupuesto</dd></div>
-              <div><dt>Presupuestos</dt><dd>Únicamente por WhatsApp</dd></div>
-            </dl>
-            <img class="slide__inset" src="img/dolce_torta_oli.webp" alt="Torta personalizada de buttercream pastel con toppers de fondant" width="640" height="640" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </article>
-      <article class="slide slide--2" data-slide aria-label="Alfajores">
-        <div class="slide__photo">
-          <img class="slide__img" src="img/dolce_surtido_alfajor.webp" alt="Alfajor con forma de flor, glaseado en blanco, con mermelada en el centro y pétalos de rosa, sostenido en la mano sobre una tabla con otras masas dulces" width="740" height="740" loading="lazy" decoding="async" style="object-position:70% 60%">
-        </div>
-        <div class="slide__panel">
-          <p class="slide__count" aria-hidden="true"><b>02</b> / 04</p>
-          <div class="slide__main">
-            <h2 class="slide__title"><span>Alfajores</span></h2>
-            <p class="slide__text">Alfajores artesanales, rellenos y decorados a mano.</p>
-            <a class="link" href="https://wa.me/59893329614?text=Hola%20Dolce%20Shop%2C%20quisiera%20pedir%20un%20presupuesto%20de%20alfajores" target="_blank" rel="noopener">Pedir presupuesto →</a>
-          </div>
-          <div class="slide__foot">
-            <dl class="slide__facts">
-              <div><dt>Pedidos</dt><dd>Con presupuesto</dd></div>
-              <div><dt>Presupuestos</dt><dd>Únicamente por WhatsApp</dd></div>
-            </dl>
-          </div>
-        </div>
-      </article>
-      <article class="slide slide--3" id="d-galletas" data-slide aria-label="Galletas">
-        <div class="slide__photo">
-          <img class="slide__img" src="img/dolce_cookies_navidad.webp" alt="Cajitas con galletas navideñas decoradas: Papá Noel, renos, árboles y bastones" width="480" height="640" loading="lazy" decoding="async" style="object-position:50% 50%">
-        </div>
-        <div class="slide__panel">
-          <p class="slide__count" aria-hidden="true"><b>03</b> / 04</p>
-          <div class="slide__main">
-            <h2 class="slide__title"><span>Galletas</span></h2>
-            <p class="slide__text">Galletas decoradas a mano, para cada fecha.</p>
-            <a class="link" href="https://wa.me/59893329614?text=Hola%20Dolce%20Shop%2C%20quisiera%20pedir%20un%20presupuesto%20de%20galletas%20decoradas" target="_blank" rel="noopener">Pedir presupuesto →</a>
-          </div>
-          <div class="slide__foot">
-            <dl class="slide__facts">
-              <div><dt>Pedidos</dt><dd>Con presupuesto</dd></div>
-              <div><dt>Presupuestos</dt><dd>Únicamente por WhatsApp</dd></div>
-            </dl>
-            <img class="slide__inset" src="img/dolce_surtido_foto.webp" alt="Galleta cuadrada con una foto impresa, sobre papel de Dolce Shop" width="420" height="340" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </article>
-      <article class="slide slide--4" data-slide aria-label="Cajas">
-        <div class="slide__photo">
-          <img class="slide__img" src="img/dolce_galletas_papa.webp" alt="Caja de meriendas con galletas de chocolate que arman una palabra, brownies y sándwiches" width="640" height="640" loading="lazy" decoding="async" style="object-position:40% 50%">
-        </div>
-        <div class="slide__panel">
-          <p class="slide__count" aria-hidden="true"><b>04</b> / 04</p>
-          <div class="slide__main">
-            <h2 class="slide__title"><span>Cajas</span></h2>
-            <p class="slide__text">Cajas de meriendas con letras de chocolate, para cada fecha.</p>
-            <a class="link" href="https://wa.me/59893329614?text=Hola%20Dolce%20Shop%2C%20quisiera%20pedir%20un%20presupuesto%20de%20una%20caja%20de%20meriendas" target="_blank" rel="noopener">Pedir presupuesto →</a>
-          </div>
-          <div class="slide__foot">
-            <dl class="slide__facts">
-              <div><dt>Pedidos</dt><dd>Con presupuesto</dd></div>
-              <div><dt>Presupuestos</dt><dd>Únicamente por WhatsApp</dd></div>
-            </dl>
-            <img class="slide__inset" src="img/dolce_surtido_tabla.webp" alt="Tabla de madera con un croissant de jamón y queso, scones y una galleta red velvet" width="640" height="480" loading="lazy" decoding="async">
-          </div>
-        </div>
-      </article>
-      </div>
-    </div>
-  </section>
-
+<section class="table-intro table-intro--dolce" id="d-medida" aria-labelledby="h-medida">
+ <div class="table-intro__copy"><p class="label">Dolce Shop · Álbum de creaciones</p><h2 id="h-medida">Cada festejo,<br>a tu manera.</h2><p class="table-lead">Hecho a mano.<br> Pensado para vos.</p><svg class="table-mark" viewBox="0 0 120 70" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M60 30C15 0 6 37 60 30C105 0 116 37 60 30ZM58 32Q45 57 25 60M62 32Q74 50 98 62"/></svg><p>Encontrá inspiración para tu próxima celebración.</p><a class="table-button" href="https://wa.me/59893329614?text=Hola%20Dolce%20Shop%2C%20quisiera%20consultar%20por%20una%20idea" target="_blank" rel="noopener">Consultar por mi idea ↗</a></div>
+ <div class="album"><figure class="album-photo album-photo--main"><img class="" src="img/dolce_torta_lambeth.webp" alt="Tortas a medida" loading="lazy" decoding="async" width="900" height="900"><figcaption>Tortas a medida</figcaption></figure><figure class="album-photo album-photo--top"><img class="" src="img/dolce_torta_oli.webp" alt="Cada ocasión, una creación" loading="lazy" decoding="async" width="900" height="900"><figcaption>Cada ocasión, una creación</figcaption></figure><figure class="album-photo album-photo--right"><img class="" src="img/dolce_cookies_navidad.webp" alt="Galletas decoradas" loading="lazy" decoding="async" width="900" height="900"><figcaption>Galletas decoradas</figcaption></figure><figure class="album-photo album-photo--front"><img class="" src="img/dolce_galletas_papa.webp" alt="Cajas para regalar" loading="lazy" decoding="async" width="900" height="900"><figcaption>Cajas para regalar</figcaption></figure></div>
+ <div class="table-ribbon"><svg class="table-mark" viewBox="0 0 120 70" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M60 30C15 0 6 37 60 30C105 0 116 37 60 30ZM58 32Q45 57 25 60M62 32Q74 50 98 62"/></svg><span>Ese detalle que lo hace tuyo</span><svg class="table-mark" viewBox="0 0 120 70" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M60 30C15 0 6 37 60 30C105 0 116 37 60 30ZM58 32Q45 57 25 60M62 32Q74 50 98 62"/></svg></div>
+</section>
+<section class="sweet-collections" id="d-tortas" aria-labelledby="h-colecciones"><div class="table-section-head"><p class="label">01 — Inspiración para tu ocasión</p><h2 id="h-colecciones">¿Qué querés celebrar?</h2><p>Cada creación es un punto de partida para imaginar la tuya.</p></div><div class="sweet-collections__grid">
+ <article><figure class="album-photo "><img class="" src="img/dolce_torta_lambeth.webp" alt="Tortas a medida" loading="lazy" decoding="async" width="900" height="900"><figcaption>Tortas a medida</figcaption></figure><h3>Una torta bien tuya.</h3><p>Colores y detalles pensados para tu celebración.</p><a class="link" href="https://wa.me/59893329614?text=Hola%20Dolce%20Shop%2C%20quisiera%20un%20presupuesto%20de%20torta" target="_blank" rel="noopener">Consultar por tortas →</a></article>
+ <article id="d-galletas"><figure class="album-photo "><img class="" src="img/dolce_cookies_navidad.webp" alt="Galletas decoradas" loading="lazy" decoding="async" width="900" height="900"><figcaption>Galletas decoradas</figcaption></figure><h3>Pequeños detalles.</h3><p>Galletas decoradas para regalar y compartir.</p><a class="link" href="https://wa.me/59893329614?text=Hola%20Dolce%20Shop%2C%20quisiera%20un%20presupuesto%20de%20galletas" target="_blank" rel="noopener">Consultar por galletas →</a></article>
+ <article><figure class="album-photo "><img class="" src="img/dolce_galletas_papa.webp" alt="Cajas para regalar" loading="lazy" decoding="async" width="900" height="900"><figcaption>Cajas para regalar</figcaption></figure><h3>Una linda sorpresa.</h3><p>Algo dulce para hacer especial una fecha.</p><a class="link" href="https://wa.me/59893329614?text=Hola%20Dolce%20Shop%2C%20quisiera%20un%20presupuesto%20de%20una%20caja" target="_blank" rel="noopener">Consultar por cajas →</a></article>
+</div></section>
+<section class="sweet-process" aria-labelledby="h-pedido"><p class="label">02 — Así empieza tu pedido</p><h2 id="h-pedido">De tu idea a la mesa.</h2><ol><li><span>01</span><h3>Contanos tu idea</h3><p>La ocasión, la fecha y cuántas personas van a compartirla.</p></li><li><span>02</span><h3>Definimos los detalles</h3><p>Consultamos el diseño y el presupuesto por WhatsApp.</p></li><li><span>03</span><h3>Preparamos tu pedido</h3><p>Una vez confirmado, empieza a tomar forma tu creación.</p></li></ol><a class="table-button" href="https://wa.me/59893329614" target="_blank" rel="noopener">Empecemos por tu idea ↗</a></section>
 </main>
+
+<section class="story" id="historia" aria-labelledby="h-historia">
+  <div class="wrap">
+    <div class="story__heading" data-reveal>
+      <p class="label label--accent">Nuestra historia</p>
+      <h2 id="h-historia">Todo empezó con algo dulce.<br><em>Después, llegó el café.</em></h2>
+      <p>Dolce Shop fue el primer paso. Después nació Aroma Moka: una cafetería para compartir sus propias creaciones, sumar nuevos sabores y encontrarnos alrededor de una mesa. Dos marcas llevadas adelante por la misma persona, cada una con su propia forma de recibirte.</p>
+    </div>
+    <div class="story__chapters">
+      <article class="story__chapter" data-reveal>
+        <img src="img/dolce_torta_lambeth.webp" alt="Torta verde menta de Dolce Shop decorada con moños rosas" width="627" height="640" loading="lazy">
+        <div><p class="label">01 — El comienzo</p><h3>Dolce Shop</h3><p>Pastelería artesanal para celebrar. Tortas, galletas y cajas pensadas para cada ocasión.</p><button class="link" type="button" data-set-mode="dolce">Explorá Dolce Shop →</button></div>
+      </article>
+      <article class="story__chapter" data-reveal>
+        <img src="img/03_cafe_taza_rosa.webp" alt="Café de Aroma Moka servido en una taza rosa" width="900" height="1350" loading="lazy">
+        <div><p class="label">02 — Una nueva mesa</p><h3>Aroma Moka</h3><p>El mismo amor por lo hecho en casa, ahora acompañado de café de especialidad y una mesa donde quedarse.</p><button class="link" type="button" data-set-mode="aroma">Explorá Aroma Moka →</button></div>
+      </article>
+    </div>
+    <div class="story__community" data-reveal>
+      <img src="img/latte_ceramica.webp" alt="Café servido en una taza de cerámica azul" width="900" height="1598" loading="lazy">
+      <div><p class="label label--accent">Una mesa con lugar para más</p><h3>También se comparte<br><em>lo que otros crean.</em></h3><p>La experiencia también se construye junto a otros emprendimientos: productos que encontrás en el local y piezas que usamos todos los días, como las tazas que acompañan tu café.</p><a class="link" href="https://www.instagram.com/aroma.moka/" target="_blank" rel="noopener">Conocé más en nuestro Instagram ↗</a></div>
+    </div>
+  </div>
+</section>
 
 <!-- ============================ CIERRE (compartido) ============================ -->
 <section class="closing on-field" id="visitanos" aria-labelledby="h-visitanos">
@@ -432,5 +308,6 @@
 
 <script src="engine/cuadra-motion.js"></script>
 <script src="js/main.js"></script>
+<script src="js/shared-table-motion.js"></script>
 </body>
 </html>

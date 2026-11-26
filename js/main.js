@@ -170,6 +170,9 @@
       localStorage.setItem("am-mode", next);
       var url = new URL(window.location.href);
       url.searchParams.set("v", next);
+      var other = next === "aroma" ? "dolce" : "aroma";
+      var anchorIndex = SECTIONS[other].indexOf(url.hash.slice(1));
+      if (anchorIndex !== -1) url.hash = SECTIONS[next][anchorIndex];
       window.history.replaceState(null, "", url.pathname + url.search + url.hash);
     } catch (e) { /* sin storage o file://: no pasa nada */ }
     if (announce && !silent) announce.textContent = "Mostrando la web de " + NAMES[next];
@@ -183,8 +186,8 @@
 
   // secciones equivalentes entre las dos webs, en el mismo orden (el cierre es compartido)
   var SECTIONS = {
-    aroma: ["inicio", "juntos", "cafe", "visitanos"],
-    dolce: ["d-inicio", "d-medida", "d-tortas", "visitanos"],
+    aroma: ["inicio", "juntos", "cafe", "historia", "visitanos"],
+    dolce: ["d-inicio", "d-medida", "d-tortas", "historia", "visitanos"],
   };
 
   function headerH() {
