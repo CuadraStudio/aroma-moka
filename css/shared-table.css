@@ -100,10 +100,17 @@ html[data-mode="dolce"] .story__community>img{border:9px solid white;border-radi
 .pill[data-open].is-open .pill__dot{background:#238346;border-color:#238346}
 .closing__head{margin-bottom:12px}
 .converge{gap:48px 56px}
-.header-status{display:flex;align-items:center;gap:5px;margin-top:5px;font:600 10px/1.3 var(--sans);white-space:nowrap;color:var(--moka)}
+.site-header__in{display:grid;grid-template-columns:72px minmax(0,1fr);height:var(--header-h)}
+.site-header__in>.brand{position:relative;width:72px;height:48px}
+.site-header__in>.brand img{width:100%;height:32px;object-fit:contain;object-position:left center}
+.site-header__in>.switch{justify-self:end}
+.header-status{position:absolute;left:0;bottom:0;display:flex;align-items:center;gap:5px;height:12px;margin:0;font:600 10px/1.2 var(--sans);white-space:nowrap;color:var(--moka)}
 .header-status .pill__dot{width:7px;height:7px;background:#b72f3d;border-color:#b72f3d}
 .header-status.is-open .pill__dot{background:#238346;border-color:#238346}
-@media(max-width:639px){:root{--header-h:80px}.site-header__in>.brand img{width:64px}.header-status{font-size:9px}}
+@media(min-width:640px){.site-header__in{grid-template-columns:96px minmax(0,1fr)}.site-header__in>.brand{width:96px;height:56px}.site-header__in>.brand img{height:40px}}
+@media(min-width:1000px){.site-header__in{grid-template-columns:96px max-content minmax(0,1fr)}.site-header__in>.nav{justify-self:end;white-space:nowrap}}
+@media(min-width:1000px) and (max-width:1199px){.site-header__in>.nav a:not(.btn){padding-left:8px;padding-right:8px;font-size:11px}.site-header__in>.nav .btn{padding-left:16px;padding-right:16px}}
+@media(max-width:639px){.header-status{font-size:9px}}
 @media(max-width:359px){.switch__btn{padding-left:10px;padding-right:10px;font-size:10px;letter-spacing:.08em}}
 
 /* Mobile compositions: preserve the collage, rather than enlarge every block. */

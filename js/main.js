@@ -335,7 +335,7 @@
         badge.hidden = false;
         badge.classList.toggle("is-open", s.open);
         badge.title = "Aroma Moka · " + s.text;
-        badge.querySelector("[data-header-open-text]").textContent = s.open ? "Café abierto" : "Café cerrado";
+        badge.querySelector("[data-header-open-text]").textContent = s.open ? "Abierto" : "Cerrado";
       });
     };
     paintOpen();
