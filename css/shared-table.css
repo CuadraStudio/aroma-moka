@@ -88,6 +88,24 @@ html[data-mode="dolce"] .story__community>img{border:9px solid white;border-radi
  .album-photo,.album-photo:hover{scale:none;transition:none}
 }
 
+/* Keep every photo caption in the layout, clear of neighboring prints. */
+.table-intro .album{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px;row-gap:64px;align-items:start;min-height:0;aspect-ratio:auto;padding:14px 10px 24px}
+.album>.album-photo{position:relative;width:100%;left:auto;right:auto;top:auto;transform:translateY(var(--depth-y,0px)) rotate(var(--album-angle,0deg))}
+.album>.album-photo--main{--album-angle:-2deg}
+.album>.album-photo--top{--album-angle:2deg}
+.album>.album-photo--right{--album-angle:1.5deg}
+.album>.album-photo--front{--album-angle:-2deg}
+.album>.album-photo figcaption{font-size:20px;padding-top:12px;line-height:1.3}
+.pill[data-open] .pill__dot{background:#b72f3d;border-color:#b72f3d}
+.pill[data-open].is-open .pill__dot{background:#238346;border-color:#238346}
+.closing__head{margin-bottom:12px}
+.converge{gap:48px 56px}
+.header-status{display:flex;align-items:center;gap:5px;margin-top:5px;font:600 10px/1.3 var(--sans);white-space:nowrap;color:var(--moka)}
+.header-status .pill__dot{width:7px;height:7px;background:#b72f3d;border-color:#b72f3d}
+.header-status.is-open .pill__dot{background:#238346;border-color:#238346}
+@media(max-width:639px){:root{--header-h:80px}.site-header__in>.brand img{width:64px}.header-status{font-size:9px}}
+@media(max-width:359px){.switch__btn{padding-left:10px;padding-right:10px;font-size:10px;letter-spacing:.08em}}
+
 /* Mobile compositions: preserve the collage, rather than enlarge every block. */
 @media(min-width:640px){
  .table-intro,.table-menu,.sweet-process{max-width:1240px;padding-left:48px;padding-right:48px}
@@ -100,7 +118,7 @@ html[data-mode="dolce"] .story__community>img{border:9px solid white;border-radi
  .story>.wrap,.closing>.wrap{max-width:1240px;padding-left:48px;padding-right:48px}
  .table-section-head{max-width:760px}
  .sweet-collections>.table-section-head{max-width:none}
- .album{min-height:0;aspect-ratio:.87}
+ .album{min-height:0;aspect-ratio:auto}
  .album-photo--right{top:49%}.album-photo--front{top:57%}
 }
 @media(max-width:639px){
@@ -119,7 +137,7 @@ html[data-mode="dolce"] .story__community>img{border:9px solid white;border-radi
  .coffee-collage__main figcaption{font-size:19px;margin:2px 8px}
  .table-ribbon{margin:0 -20px;padding:10px 20px;font-size:17px;gap:12px}
  .table-ribbon .table-mark{width:25px;height:26px}
- .album{min-height:0;aspect-ratio:1.07;width:96%;margin:0 auto 12px}
+ .album{min-height:0;aspect-ratio:auto;width:96%;margin:0 auto 12px}
  .album-photo--main{width:60%;top:4%;left:1%}
  .album-photo--top{width:39%;top:0;right:1%}
  .album-photo--right{width:40%;top:49%;right:0}
@@ -127,6 +145,9 @@ html[data-mode="dolce"] .story__community>img{border:9px solid white;border-radi
  .album-photo img{border-width:5px;box-shadow:0 3px 5px #4f2c141a,0 8px 16px #4f2c1426}
  .album-photo figcaption{font-size:16px;line-height:1.1;padding:5px 2px 0}
  .album-photo--top figcaption{font-size:14px}
+ .table-intro .album{column-gap:22px;row-gap:36px;padding:10px 4px 16px}
+ .album>.album-photo{width:100%;left:auto;right:auto;top:auto}
+ .album>.album-photo figcaption{font-size:16px;line-height:1.25;padding-top:9px}
  .table-section-head{margin-bottom:24px}
  .table-section-head h2,.table-place h2,.sweet-process h2{font-size:29px;line-height:1.14;margin:10px 0 12px}
  .table-section-head>p:last-child{font-size:15px;line-height:1.5}
@@ -162,7 +183,7 @@ html[data-mode="dolce"] .story__community>img{border:9px solid white;border-radi
  .story h3{font-size:23px;margin:8px 0 12px}
  .story__community p:not(.label){font-size:14px;line-height:1.5;margin-bottom:12px}
  .story__community .link{font-size:10px;letter-spacing:.04em;min-height:44px;display:inline-flex;align-items:center}
- .closing__in{padding-top:36px;padding-bottom:36px;gap:24px}
+ .closing__in{padding-top:48px;padding-bottom:48px;gap:32px}
  .closing__title{font-size:30px}
  .info__title{font-size:20px}
  .info dl>div{font-size:14px;gap:12px;padding:9px 0}

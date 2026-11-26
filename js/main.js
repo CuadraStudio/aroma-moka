@@ -180,7 +180,7 @@
   }
 
   /* Cambio de web: la nueva se abre como un círculo desde donde se tocó (API de transiciones
-     de vista, ~0,65 s) y deja a la persona en el mismo lugar de la otra web. En un navegador
+     de vista, ~0,65 s) y lleva a la persona al inicio de la otra web. En un navegador
      sin esa API queda una cortina de color. Con "reducir movimiento", un fundido de 150 ms. */
   var busy = false;
 
@@ -190,43 +190,13 @@
     dolce: ["d-inicio", "d-medida", "d-tortas", "historia", "visitanos"],
   };
 
-  function headerH() {
-    var h = document.querySelector(".site-header");
-    return h ? h.offsetHeight : 0;
-  }
-
-  // en qué sección y a qué altura de ella está la persona, para ubicarla igual en la otra web
-  function capturePos() {
-    var ids = SECTIONS[mode], line = window.scrollY + headerH(), idx = 0, i, r;
-    for (i = 0; i < ids.length; i++) {
-      r = document.getElementById(ids[i]).getBoundingClientRect();
-      if (r.height && r.top + window.scrollY <= line + 1) idx = i;
-    }
-    var sec = document.getElementById(ids[idx]);
-    var top = sec.getBoundingClientRect().top + window.scrollY;
-    return {
-      idx: idx,
-      frac: Math.max(0, Math.min(1, (line - top) / (sec.offsetHeight || 1))),
-      bottom: window.scrollY + window.innerHeight >= root.scrollHeight - 4,
-    };
-  }
-
-  function restorePos(pos, next) {
-    var max = Math.max(0, root.scrollHeight - window.innerHeight), y;
-    if (pos.bottom) {
-      y = max;
-    } else {
-      var sec = document.getElementById(SECTIONS[next][pos.idx]);
-      var top = sec.getBoundingClientRect().top + window.scrollY;
-      y = top + pos.frac * sec.offsetHeight - headerH();
-    }
-    window.scrollTo({ top: Math.max(0, Math.min(max, y)), behavior: "instant" });
-  }
-
-  function swapKeepingPlace(next, pos) {
+  function swapToTop(next) {
     apply(next);
-    restorePos(pos, next);
-    scrub(); // que las variables de scroll ya correspondan a la nueva posición en el primer cuadro
+    var url = new URL(window.location.href);
+    url.hash = "";
+    window.history.replaceState(null, "", url.pathname + url.search);
+    window.scrollTo({ top: 0, behavior: "instant" });
+    scrub();
   }
 
   function hasViewTransitions() {
@@ -236,14 +206,14 @@
   // respaldo para navegadores sin transiciones de vista: cortina de color (el tono de la portada de destino)
   var CURTAIN = { aroma: "#F4D6BB", dolce: "#F3CCCB" };
   function switchCurtain(next, pos) {
-    if (reduce || !curtain) { swapKeepingPlace(next, pos); return; }
+    if (reduce || !curtain) { swapToTop(next); return; }
     curtain.style.background = CURTAIN[next];
     curtain.className = "curtain";
     void curtain.offsetWidth; // reinicia la transición
     busy = true;
     curtain.classList.add("is-in");
     window.setTimeout(function () {
-      swapKeepingPlace(next, pos);
+      swapToTop(next);
       curtain.classList.remove("is-in");
       curtain.classList.add("is-out");
       window.setTimeout(function () { curtain.className = "curtain"; busy = false; }, 480);
@@ -252,18 +222,18 @@
 
   // con "reducir movimiento": fundido corto si el navegador lo permite, si no cambio directo
   function fadeSwap(next, pos) {
-    if (!hasViewTransitions()) { swapKeepingPlace(next, pos); return; }
+    if (!hasViewTransitions()) { swapToTop(next); return; }
     busy = true;
     var vt;
     try {
-      vt = document.startViewTransition(function () { swapKeepingPlace(next, pos); });
-    } catch (e) { busy = false; swapKeepingPlace(next, pos); return; }
+      vt = document.startViewTransition(function () { swapToTop(next); });
+    } catch (e) { busy = false; swapToTop(next); return; }
     vt.finished.catch(function () {}).then(function () { busy = false; });
   }
 
   // la web nueva se abre como un círculo desde donde se tocó
   function switchCircle(next, trigger) {
-    var pos = capturePos();
+    var pos;
     if (!hasViewTransitions()) { switchCurtain(next, pos); return; }
     if (reduce) { fadeSwap(next, pos); return; }
     var rect = (trigger || switchBtns[0]).getBoundingClientRect();
@@ -274,8 +244,8 @@
     busy = true;
     var vt;
     try {
-      vt = document.startViewTransition(function () { swapKeepingPlace(next, pos); });
-    } catch (e) { busy = false; swapKeepingPlace(next, pos); return; }
+      vt = document.startViewTransition(function () { swapToTop(next); });
+    } catch (e) { busy = false; swapToTop(next); return; }
     vt.ready.then(function () {
       root.animate(
         { clipPath: ["circle(0px at " + x + "px " + y + "px)", "circle(" + radius + "px at " + x + "px " + y + "px)"] },
@@ -286,7 +256,8 @@
   }
 
   function switchTo(next, trigger) {
-    if (next === mode || busy) return;
+    if (busy) return;
+    if (next === mode) { swapToTop(next); return; }
     switchCircle(next, trigger);
   }
 
@@ -360,6 +331,12 @@
       openEl.hidden = false;
       openEl.classList.toggle("is-open", s.open);
       if (openText.textContent !== s.text) openText.textContent = s.text;
+      document.querySelectorAll("[data-header-open]").forEach(function (badge) {
+        badge.hidden = false;
+        badge.classList.toggle("is-open", s.open);
+        badge.title = "Aroma Moka · " + s.text;
+        badge.querySelector("[data-header-open-text]").textContent = s.open ? "Café abierto" : "Café cerrado";
+      });
     };
     paintOpen();
     window.setInterval(paintOpen, 60000);
